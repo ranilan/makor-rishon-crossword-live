@@ -51,7 +51,8 @@
             <div class="weekly-row downloads">
               <a id="issue-image" target="_blank" rel="noopener noreferrer" hidden>תמונה</a>
               <a id="issue-pdf" target="_blank" rel="noopener noreferrer" hidden>PDF</a>
-              <button type="button" onclick="document.getElementById('my-copy').click()">תמונה מהמכשיר</button>
+              <a id="issue-solutions" target="_blank" rel="noopener noreferrer">פתרונות ↗</a>
+              <button type="button" id="select-copy">תמונה מהמכשיר</button>
               <input hidden type="file" id="my-copy" accept="image/jpeg,image/png,image/webp">
             </div>
             <small id="file-note" aria-live="polite">אפשר להציג תמונה של ההגדרות לצד הלוח. התמונה נשארת במכשיר שלך.</small>
@@ -88,6 +89,6 @@
       <div class="archive-list" id="archive-list"></div>
     </dialog>
 
-    <script src="script.js?v=2026-12-25-1"></script>
+    <script src="script.js?v=2026-12-25-2"></script>
   </body>
 </html>

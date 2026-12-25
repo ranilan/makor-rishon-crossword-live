@@ -88,6 +88,7 @@ function showWeeklyIssue(puzzle) {
   const dialog = document.getElementById("source-dialog");
   const preview = document.getElementById("local-preview");
   const upload = document.getElementById("my-copy");
+  document.getElementById("select-copy").onclick = () => upload.click();
   const inline = document.getElementById("local-copy");
   const title = dialog.querySelector("strong");
   const postLink = document.getElementById("source-link");
@@ -95,6 +96,11 @@ function showWeeklyIssue(puzzle) {
   const note = document.getElementById("file-note");
   panel.hidden = false;
   title.textContent = puzzle.title;
+  const solutionPage = new URL("https://www.14across.co.il/answers.php");
+  solutionPage.searchParams.set("crossword","20");
+  solutionPage.searchParams.set("date",dateLabel(puzzle.date));
+  solutionPage.searchParams.set("name","מקור ראשון");
+  document.getElementById("issue-solutions").href = solutionPage.href;
   postLink.href = puzzle.sourcePostUrl;
   postLink.textContent = "פתיחת הפרסום המקורי ↗";
   sourceImage.hidden = true;
