@@ -405,3 +405,29 @@ h1 {
     display: none;
   }
 }
+
+[hidden] { display:none !important }
+#issue-date { display:block; margin-top:5px; font-weight:700; font-size:.9rem; color:var(--focus); text-align:right }
+.archive-list a[aria-current] {border-color:var(--focus);box-shadow:inset -4px 0 var(--focus)}
+#issue-panel { padding:14px; margin-bottom:12px; background:var(--cell); border:1px solid var(--line); border-radius:8px }
+.weekly-row {display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.weekly-row a, .downloads button { font-weight:700;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;padding:8px 14px;border-radius:6px;min-height:42px;color:var(--paper);background:var(--focus) }
+.downloads { margin:12px 0 8px;justify-content:flex-start }
+.downloads a,.downloads button {background:#fffaf0;color:var(--focus);border:1px solid var(--line);cursor:pointer;flex:auto;padding:6px 10px }
+#file-note {color:#545e62;line-height:1.5;display:block}
+#letter-count {font-size:.93rem;color:var(--focus);margin-top:12px;font-weight:700}
+#zoom-copy {padding:0;width:100%;margin:10px 0;cursor:zoom-in;display:block}
+#local-preview {width:100%;display:block}
+#weekly-info {margin:10px 14px;line-height:1.6}
+.weekly .clues {grid-template-columns:repeat(2,minmax(0,1fr))}
+.weekly .clue {padding:10px 7px;min-height:44px;line-height:1.5;overflow-wrap:anywhere;font-variant-numeric:tabular-nums}
+.weekly .toolbar {grid-template-columns:repeat(6,1fr)}
+@media (max-width:760px) {
+  .weekly .toolbar {grid-template-columns:repeat(3,1fr)}
+  .weekly.keyboard-open .toolbar {grid-template-columns:1fr}
+  .keyboard-open #weekly-source::before {font-size:.85rem}
+  .weekly .top-actions {flex:1;gap:4px}
+  .weekly .icon-button {padding-inline:7px;min-height:38px;font-size:.9rem}
+  .weekly .clues {grid-template-columns:1fr}
+  .weekly .board {min-width:0}
+}
